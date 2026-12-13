@@ -1,7 +1,6 @@
 # Death Battle 
 **WannaGame Freshman 2026**     
 **pwn**     
-**author: Đỗ Thanh Sơn**
 ## Tóm Tắt 
 - Đề cho ta file binary `arena` chọn 1 trong 2 heroes để đánh quái. Mỗi turn ta chọn 1 để attack và 2 để defend. Khi đánh xong 2 con quái, ta được 5000 gold và chọn mua seals. Đủ 20 seals sẽ mở archive và được ghi lại note.
 ## Phân tích
